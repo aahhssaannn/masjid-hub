@@ -1,0 +1,34 @@
+﻿Resolving dependencies...
+Downloading packages...
+  app_links 6.4.1 (7.0.0 available)
+  characters 1.4.0 (1.4.1 available)
+  dart_jsonwebtoken 3.3.1 (3.3.2 available)
+  flutter_lints 3.0.2 (6.0.0 available)
+  lints 3.0.0 (6.1.0 available)
+  matcher 0.12.17 (0.12.19 available)
+  material_color_utilities 0.11.1 (0.13.0 available)
+  meta 1.17.0 (1.18.1 available)
+  shared_preferences_android 2.4.20 (2.4.21 available)
+  test_api 0.7.7 (0.7.10 available)
+  win32 5.15.0 (6.0.0 available)
+Got dependencies!
+11 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing Mama...                                               
+
+   info - Use interpolation to compose strings and values - lib\screens\detail_program_donasi_screen.dart:34:25 - prefer_interpolation_to_compose_strings
+warning - The value of the field '_searchController' isn't used - lib\screens\hadits_detail_screen.dart:21:31 - unused_field
+   info - Use 'const' with the constructor to improve performance - lib\screens\hadits_list_screen.dart:69:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\hadits_list_screen.dart:69:42 - prefer_const_constructors
+   info - Don't use 'BuildContext's across async gaps - lib\screens\quran_detail_screen.dart:71:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\screens\quran_detail_screen.dart:91:28 - use_build_context_synchronously
+  error - The getter 'assignment_add_rounded' isn't defined for the type 'Icons' - lib\screens\takmir\takmir_dashboard_screen.dart:196:25 - undefined_getter
+   info - Use 'const' with the constructor to improve performance - lib\screens\takmir\takmir_dashboard_screen.dart:343:14 - prefer_const_constructors
+warning - Unused import: 'package:masjid_hub/core/theme/app_theme.dart' - lib\screens\takmir\tambah_laporan_screen.dart:3:8 - unused_import
+warning - Unused import: 'package:intl/intl.dart' - lib\screens\takmir\tambah_laporan_screen.dart:10:8 - unused_import
+   info - The private field _tanggalLaporan could be 'final' - lib\screens\takmir\tambah_laporan_screen.dart:25:12 - prefer_final_fields
+   info - Use 'const' with the constructor to improve performance - lib\screens\takmir\tambah_laporan_screen.dart:178:18 - prefer_const_constructors
+warning - Unused import: 'package:masjid_hub/core/theme/app_theme.dart' - lib\screens\takmir\tambah_program_screen.dart:3:8 - unused_import
+   info - Use 'const' with the constructor to improve performance - lib\screens\takmir\tambah_program_screen.dart:153:14 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\transaksi_berhasil_screen.dart:29:15 - prefer_const_constructors
+
